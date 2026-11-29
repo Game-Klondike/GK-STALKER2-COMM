@@ -2,4 +2,4 @@ blank_issues_enabled: true
 contact_links:
   - name: Повідомити з застосунку
     url: https://stalker2.gameklondike.pp.ua
-    about: Кнопка «Повідомити про помилку» в Zone Companion сама додає технічний контекст.
+    about: Кнопка «Повідомити про помилку» у «Супутнику сталкера» сама додає технічний контекст.
